@@ -6,8 +6,15 @@ The packages in this project enable cross code support for both Entity Framework
 
 **EF Users:**
 
+1.  Install the nuget package E01D.Std.Data.EF.All
+2.  Create your POCO
+3.  (TO-DO)
+
 **Dapper Users:**
-1.  Install the nuget package E01D.Std.
+1.  Install the nuget package E01D.Std.Data.Dap.All
+2.  Create your POCO
+3.  Register your POCOs with the type system and assign a data handler API.
+
 
 # Packages
 This project produces and uses the following packages:
